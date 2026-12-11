@@ -1,0 +1,280 @@
+{
+ "generated_by": "MIDAS_RL/scripts/plan_touch_1x.py",
+ "created": "2026-12-07 15:08",
+ "joint_order": [
+  "thumb_dip_joint",
+  "thumb_mcp_joint",
+  "thumb_cmc_side_joint",
+  "thumb_cmc_roll_joint",
+  "index_pip_joint",
+  "index_mcp_pitch_joint",
+  "index_mcp_abad_joint",
+  "middle_pip_joint",
+  "middle_mcp_pitch_joint",
+  "middle_mcp_abad_joint",
+  "ring_pip_joint",
+  "ring_mcp_pitch_joint",
+  "ring_mcp_abad_joint"
+ ],
+ "notes": "Joint targets in rad, hand API motor order (0-12). Every segment between consecutive poses of a path is collision-free over its whole joint box widened by tol_rad + overshoot * travel, so the executor must reach each waypoint within tol_rad before starting the next segment.",
+ "seed": 0,
+ "tol_rad": 0.06,
+ "approach_tol_rad": 0.04,
+ "min_segment_s": 0.3,
+ "overshoot": 0.15,
+ "skew": 0.3,
+ "press_mm": 1.5,
+ "pre_gap_mm": 20.0,
+ "touch_info": {
+  "index": {
+   "cost": 2.5432066120287633,
+   "gap_mm": 0.36386689172295783,
+   "tip_y_mm": [
+    27.726882425328466,
+    28.155049919233587
+   ],
+   "pad_cos": [
+    0.6970067676206607,
+    0.8114203395946261
+   ],
+   "clear": 0.0,
+   "gap_c": 0.20394899291760094,
+   "tip_c": 0.3729660479723098,
+   "lim_c": 0.0
+  },
+  "middle": {
+   "cost": 4.877968440666762,
+   "gap_mm": 0.2999418416088988,
+   "tip_y_mm": [
+    29.905145444302235,
+    32.685688809426516
+   ],
+   "pad_cos": [
+    0.5086119636508556,
+    0.2718959684624345
+   ],
+   "clear": 0.0,
+   "gap_c": 1.6911992277383565e-07,
+   "tip_c": 0.0,
+   "lim_c": 0.0
+  },
+  "ring": {
+   "cost": 4.964793469258095,
+   "gap_mm": 0.1665033369170742,
+   "tip_y_mm": [
+    27.95370676083549,
+    32.06709982389308
+   ],
+   "pad_cos": [
+    0.6124458582166405,
+    0.37180159263771656
+   ],
+   "clear": 0.0,
+   "gap_c": 0.8910679527138101,
+   "tip_c": 0.010715319961712818,
+   "lim_c": 0.0
+  }
+ },
+ "poses": {
+  "home": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "index_pre": [
+   1.35,
+   -0.7016,
+   0.0652,
+   1.5705,
+   -0.4629,
+   -0.4953,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "index_touch": [
+   1.35,
+   -0.7447,
+   0.008,
+   1.6411,
+   -0.595,
+   -0.6053,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "middle_pre": [
+   -0.7755,
+   0.4835,
+   0.3567,
+   1.8968,
+   0.0,
+   0.0,
+   0.0,
+   -0.2746,
+   -1.0093,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "middle_touch": [
+   -0.8032,
+   0.4183,
+   0.3061,
+   1.9939,
+   0.0,
+   0.0,
+   0.0,
+   -0.3333,
+   -1.0762,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "ring_pre": [
+   1.345,
+   -1.0098,
+   0.6916,
+   1.8871,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -0.3844,
+   -1.0268,
+   0.0
+  ],
+  "ring_touch": [
+   1.3037,
+   -1.0504,
+   0.6518,
+   2.0145,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -0.4754,
+   -1.1223,
+   0.0
+  ],
+  "index_hover": [
+   1.35,
+   -0.7016,
+   0.0652,
+   1.5705,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "middle_hover": [
+   -0.7755,
+   0.4835,
+   0.3567,
+   1.8968,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "ring_hover": [
+   1.345,
+   -1.0098,
+   0.6916,
+   1.8871,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "paths": {
+  "home>index": [
+   "index_hover",
+   "index_pre",
+   "index_touch"
+  ],
+  "index>home": [
+   "index_pre",
+   "index_hover",
+   "home"
+  ],
+  "index>middle": [
+   "index_pre",
+   "index_hover",
+   "middle_hover",
+   "middle_pre",
+   "middle_touch"
+  ],
+  "middle>index": [
+   "middle_pre",
+   "middle_hover",
+   "index_hover",
+   "index_pre",
+   "index_touch"
+  ],
+  "middle>ring": [
+   "middle_pre",
+   "middle_hover",
+   "ring_hover",
+   "ring_pre",
+   "ring_touch"
+  ],
+  "ring>middle": [
+   "ring_pre",
+   "ring_hover",
+   "middle_hover",
+   "middle_pre",
+   "middle_touch"
+  ],
+  "middle>home": [
+   "middle_pre",
+   "middle_hover",
+   "home"
+  ],
+  "ring>home": [
+   "ring_pre",
+   "ring_hover",
+   "home"
+  ]
+ }
+}
